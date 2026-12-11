@@ -22,5 +22,5 @@ publication_types: ["article-journal"]
 publication: "*Physical Review Letters* 135, 206102 (2025), Editors' Suggestion"
 summary: "Revealing a latent phase transition in two-dimensional PdSe2."
 featured: true
-url_source: "https://journals.aps.org/prl/accepted/10.1103/hcy1-7znw"
+url_source: "https://journals.aps.org/prl/abstract/10.1103/hcy1-7znw"
 ---

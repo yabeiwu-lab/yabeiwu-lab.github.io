@@ -10,7 +10,7 @@ banner:
   image: ''
 ---
 
-以下为截至 2026 年 8 月的完整已发表/已接收论文列表。论文题目链接至期刊页面；页面下方保留了部分代表性论文的检索与详情入口。
+以下为截至 2026 年 12 月的完整已发表/已接收论文列表。论文题目链接至期刊页面；页面下方保留了部分代表性论文的检索与详情入口。
 
 <aside class="citation-tool" id="openalex-citation-tool" data-author-id="A5010162353">
   <div>
@@ -34,49 +34,51 @@ banner:
 
 ## 第一 / 通讯作者论文
 
-1. [Molecular Engineering of 2D Hybrid Perovskites: Tailoring Alkyl Chain Length for Tunable Ferroelectricity and Spin Properties](/publication/molecular-engineering-2d-hybrid-perovskites/)<br>
-   *The Journal of Physical Chemistry C* **130**, 12741–12747 (2026)
+1. [From Hund Metal to Mott Insulator: The U–J Phase Diagram of LaRuO₃ by First-Principles Study](https://doi.org/10.1016/j.commatsci.2026.115308)<br>
+   *Computational Materials Science* **277**, 115308 (2027)
 2. [Functional Dependence of d-State Bonding and Magnetovolume Effects in Heusler Alloys](https://pubs.rsc.org/cp/article-abstract/doi/10.1039/d6cp01889k/1293372/Functional-dependence-of-d-state-bonding-and)<br>
-   *Physical Chemistry Chemical Physics*, accepted/published online (2026)
-3. [Polarization Engineering of the Orbital Hall Conductivity in the Two-Dimensional Ferroelectric Higher-Order Topological Insulators Tl₂S and SnS](https://journals.aps.org/prb/accepted/10.1103/nqkg-2sj7)<br>
-   *Physical Review B*, accepted (2026)
-4. [Generative Inverse Design of Cold Metals for Low-Power Electronics](https://www.sciencedirect.com/science/article/pii/S0264127526013511)<br>
+   *Physical Chemistry Chemical Physics* **28**, 21305–21314 (2026)
+3. [Molecular Engineering of 2D Hybrid Perovskites: Tailoring Alkyl Chain Length for Tunable Ferroelectricity and Spin Properties](/publication/molecular-engineering-2d-hybrid-perovskites/)<br>
+   *The Journal of Physical Chemistry C* **130**, 12741–12747 (2026)
+4. [Polarization Engineering of the Orbital Hall Conductivity in the Two-Dimensional Ferroelectric Higher-Order Topological Insulators Tl₂S and SnS](https://journals.aps.org/prb/abstract/10.1103/nqkg-2sj7)<br>
+   *Physical Review B* **114**, 125132 (2026)
+5. [Generative Inverse Design of Cold Metals for Low-Power Electronics](https://www.sciencedirect.com/science/article/pii/S0264127526013511)<br>
    *Materials & Design* **269**, 116776 (2026)
-5. [A Quasi-One-Dimensional Cluster Vibration Strategy for Thermoelectric Materials: The Case of Na₂AgSb](https://www.sciencedirect.com/science/article/pii/S0264127526009196)<br>
+6. [A Quasi-One-Dimensional Cluster Vibration Strategy for Thermoelectric Materials: The Case of Na₂AgSb](https://www.sciencedirect.com/science/article/pii/S0264127526009196)<br>
    *Materials & Design* **267**, 116346 (2026)
-6. [Application of Literature Datasets and Knowledge Transfer to Accelerate Material Design](https://www.sciencedirect.com/science/article/pii/S2352492826006094)<br>
-   *Materials Today Communications*, 115225 (2026)
-7. [Tailoring the Many-Body Effects and Phase Configurations in Monolayer MSi₂X₄ for Wide-Range Bandgap Engineering](https://pubs.rsc.org/en/content/articlelanding/2026/cp/d6cp00516k)<br>
+7. [Application of Literature Datasets and Knowledge Transfer to Accelerate Material Design](https://www.sciencedirect.com/science/article/pii/S2352492826006094)<br>
+   *Materials Today Communications* **53**, 115225 (2026)
+8. [Tailoring the Many-Body Effects and Phase Configurations in Monolayer MSi₂X₄ for Wide-Range Bandgap Engineering](https://pubs.rsc.org/en/content/articlelanding/2026/cp/d6cp00516k)<br>
    *Physical Chemistry Chemical Physics* **28**, 8856–8863 (2026)
-8. [Latent Phase Transition in Two-Dimensional PdSe₂](https://journals.aps.org/prl/accepted/10.1103/hcy1-7znw)<br>
+9. [Latent Phase Transition in Two-Dimensional PdSe₂](https://journals.aps.org/prl/abstract/10.1103/hcy1-7znw)<br>
    *Physical Review Letters* **135**, 206102 (2025), Editors' Suggestion
-9. [Atomic Origins of Leakage Paths in Epitaxial Al₁₋ₓScₓN Thin Films](https://pubs.acs.org/doi/10.1021/acs.nanolett.5c03675)<br>
+10. [Atomic Origins of Leakage Paths in Epitaxial Al₁₋ₓScₓN Thin Films](https://pubs.acs.org/doi/10.1021/acs.nanolett.5c03675)<br>
    *Nano Letters* **25**, 14371 (2025)
-10. [Vacancy Order-Disorder Transition and Band Convergence in HfRu₁.₅Sb: A First-Principles Study](https://www.sciencedirect.com/science/article/pii/S2542529325002044)<br>
+11. [Vacancy Order-Disorder Transition and Band Convergence in HfRu₁.₅Sb: A First-Principles Study](https://www.sciencedirect.com/science/article/pii/S2542529325002044)<br>
    *Materials Today Physics* **58**, 101848 (2025)
-11. [Interlaced Nanotwinned Diamond and Its Deformation Mechanism under Pure Shear Strain](https://www.sciencedirect.com/science/article/pii/S2542529325000410)<br>
+12. [Interlaced Nanotwinned Diamond and Its Deformation Mechanism under Pure Shear Strain](https://www.sciencedirect.com/science/article/pii/S2542529325000410)<br>
    *Materials Today Physics* **52**, 101685 (2025)
-12. [Interpretable Model of Dielectric Constant for Rational Design of Microwave Dielectric Materials: A Machine Learning Study](https://www.oaepublish.com/pre_onlines/jmi.2024.75)<br>
+13. [Interpretable Model of Dielectric Constant for Rational Design of Microwave Dielectric Materials: A Machine Learning Study](https://www.oaepublish.com/pre_onlines/jmi.2024.75)<br>
    *Journal of Materials Informatics* **5**, 7 (2025)
-13. [Manipulating Hetero-Nanowire Films for Flexible and Multifunctional Thermoelectric Devices](https://onlinelibrary.wiley.com/doi/abs/10.1002/adma.202400020)<br>
+14. [Manipulating Hetero-Nanowire Films for Flexible and Multifunctional Thermoelectric Devices](https://onlinelibrary.wiley.com/doi/abs/10.1002/adma.202400020)<br>
    *Advanced Materials* **36**, 240020 (2024)
-14. [Advancing First-Principles Dielectric Property Prediction of Complex Microwave Materials: An Elemental Unit-Based Approach](https://www.nature.com/articles/s41524-024-01366-8)<br>
+15. [Advancing First-Principles Dielectric Property Prediction of Complex Microwave Materials: An Elemental Unit-Based Approach](https://www.nature.com/articles/s41524-024-01366-8)<br>
     *npj Computational Materials* **10**, 179 (2024)
-15. [Exploiting the Stereoelectronic Effects for Selective Tuning of Band Edge States of α-SnO: GW Quasiparticle Calculations](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.106.085201)<br>
+16. [Exploiting the Stereoelectronic Effects for Selective Tuning of Band Edge States of α-SnO: GW Quasiparticle Calculations](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.106.085201)<br>
     *Physical Review B* **106**, 085201 (2022)
-16. [Protected Band Edge States and Dielectric Tunable Quasiparticle and Excitonic Properties of Monolayer MoSi₂N₄](https://www.nature.com/articles/s41524-022-00815-6)<br>
+17. [Protected Band Edge States and Dielectric Tunable Quasiparticle and Excitonic Properties of Monolayer MoSi₂N₄](https://www.nature.com/articles/s41524-022-00815-6)<br>
     *npj Computational Materials* **8**, 129 (2022)
-17. [Remarkable Band-Gap Renormalization via Dimensionality of the Layered Material C₃B](https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.14.014073)<br>
+18. [Remarkable Band-Gap Renormalization via Dimensionality of the Layered Material C₃B](https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.14.014073)<br>
     *Physical Review Applied* **14**, 014073 (2020)
-18. [Quasiparticle Electronic Structure of Honeycomb C₃N: From Monolayer to Bulk](http://iopscience.iop.org/article/10.1088/2053-1583/aaeeaa/meta)<br>
+19. [Quasiparticle Electronic Structure of Honeycomb C₃N: From Monolayer to Bulk](http://iopscience.iop.org/article/10.1088/2053-1583/aaeeaa/meta)<br>
     *2D Materials* **6**, 015018 (2018)
-19. [Engineering the Near-Edge Electronic Structure of SnSe through Strains](https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.8.034007)<br>
+20. [Engineering the Near-Edge Electronic Structure of SnSe through Strains](https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.8.034007)<br>
     *Physical Review Applied* **8**, 034007 (2017), Editors' Suggestion
 
 ## 合作作者论文
 
 1. [Universal and Task-Specific Machine-Learning Interatomic Potentials with Eleven-Element Database for Thermal-Transport Modeling of Semiconductors and Interfaces](https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.202532186)<br>
-   *Advanced Functional Materials*, e32186 (2026)
+   *Advanced Functional Materials* **36**, e32186 (2026)
 2. [Local Atomic Energy Regularization with Posterior Information Optimization in Machine-Learning Interatomic Potentials](https://journals.aps.org/prb/abstract/10.1103/lrb4-qhkl)<br>
    *Physical Review B* **112**, 064306 (2025)
 3. [Global Universal Scaling and Ultrasmall Parameterization in Machine-Learning Interatomic Potentials with Superlinearity](https://www.pnas.org/doi/10.1073/pnas.2503439122)<br>
